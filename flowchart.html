@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Flowchart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Flowchart</h2>
+    <p>Vẽ luồng quy trình đơn giản.</p>
+    <div class="input-group">
+      <label>Loại đầu vào</label>
+      <select>
+        <option>Dán nội dung</option>
+        <option>URL</option>
+        <option>Tải tệp</option>
+      </select>
+    </div>
+    <div class="input-group">
+      <label>DSL (A -&gt; B)</label>
+      <textarea>Start -&gt; Validate\nValidate -&gt; Success\nValidate -&gt; Fail\nSuccess -&gt; End\nFail -&gt; End</textarea>
+    </div>
+    <button class="button">Tạo sơ đồ</button>
+    <button class="button" style="background-color:#ccc;color:#333;">Copy Mermaid</button>
+    <div class="input-group" style="margin-top:20px;">
+      <label>Preview</label>
+      <div class="output-box">Preview của sơ đồ sẽ hiển thị ở đây.</div>
+    </div>
+    <div class="input-group">
+      <label>Mã Mermaid</label>
+      <div class="output-box">Code mermaid sẽ hiển thị ở đây.</div>
+    </div>
+  </div>
+</body>
+</html>
