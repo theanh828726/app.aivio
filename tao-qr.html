@@ -1,36 +1,26 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>Tạo mã QR</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>Tạo mã QR</h2>
-    <p>Sinh mã QR nhanh, tải về PNG.</p>
-    <div class="input-group">
-      <label>Nội dung</label>
-      <input type="text" value="https://aiva.app">
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tạo mã QR</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
+      <h2>Tạo mã QR</h2>
+      <p>Sinh mã QR nhanh (hướng dẫn + chuẩn hóa nội dung).</p>
     </div>
-    <div class="input-group">
-      <label>Kích thước (px)</label>
-      <input type="number" value="192">
-    </div>
-    <div class="input-group">
-      <label>Mức độ sai số</label>
-      <select>
-        <option value="L">L - 7%</option>
-        <option value="M">M - 15%</option>
-        <option value="Q">Q - 25%</option>
-        <option value="H">H - 30%</option>
-      </select>
-    </div>
-    <div class="output-box" style="height:200px; display:flex; align-items:center; justify-content:center; margin-top:15px;">
-      Xem trước QR code
-    </div>
-    <button class="button">Tải PNG</button>
-    <button class="button" style="background-color:#ccc;color:#333;">Copy nội dung</button>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="qr" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="text">Nội dung QR</label><input id="text" name="text" type="text" placeholder="Nhập nội dung qr..."/></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

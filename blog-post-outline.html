@@ -1,19 +1,28 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>Blog Post Outline</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>Blog Post Outline</h2>
-    <div class="placeholder-card">
-      <h2>Blog Post Outline Generator</h2>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blog Post Outline</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
+      <h2>Blog Post Outline</h2>
       <p>Tạo outline bài blog chi tiết và logic.</p>
-      <p>Đang phát triển...</p>
-      <span class="button" style="background-color:#e0d5ff;color:#555;cursor:default;">Sắp ra mắt</span>
     </div>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="blog_outline" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="topic">Chủ đề</label><input id="topic" name="topic" type="text" placeholder="Nhập chủ đề..."/></div>
+<div class="form-group"><label for="keywords">Từ khóa</label><input id="keywords" name="keywords" type="text" placeholder="Nhập từ khóa..."/></div>
+<div class="form-group"><label for="audience">Độc giả</label><input id="audience" name="audience" type="text" placeholder="Nhập độc giả..."/></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

@@ -1,19 +1,27 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>CTA Generator</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>CTA Generator</h2>
-    <div class="placeholder-card">
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CTA Generator</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
       <h2>CTA Generator</h2>
-      <p>Tạo Call‑to‑Action mạnh mẽ, thúc đẩy hành động.</p>
-      <p>Đang phát triển...</p>
-      <span class="button" style="background-color:#e0d5ff;color:#555;cursor:default;">Sắp ra mắt</span>
+      <p>Tạo Call‑to‑Action mạnh mẽ.</p>
     </div>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="cta" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="context">Ngữ cảnh</label><textarea id="context" name="context" placeholder="Nhập ngữ cảnh..."></textarea></div>
+<div class="form-group"><label for="tone">Tone</label><input id="tone" name="tone" type="text" placeholder="Nhập tone..."/></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

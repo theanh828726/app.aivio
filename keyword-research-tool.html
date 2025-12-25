@@ -1,19 +1,28 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>Keyword Research Tool</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>Keyword Research Tool</h2>
-    <div class="placeholder-card">
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Keyword Research Tool</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
       <h2>Keyword Research Tool</h2>
       <p>Nghiên cứu từ khóa hiệu quả cho SEO.</p>
-      <p>Đang phát triển...</p>
-      <span class="button" style="background-color:#e0d5ff;color:#555;cursor:default;">Sắp ra mắt</span>
     </div>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="keyword_research" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="topic">Chủ đề</label><input id="topic" name="topic" type="text" placeholder="Nhập chủ đề..."/></div>
+<div class="form-group"><label for="industry">Ngành</label><input id="industry" name="industry" type="text" placeholder="Nhập ngành..."/></div>
+<div class="form-group"><label for="locale">Khu vực</label><input id="locale" name="locale" type="text" placeholder="Nhập khu vực..."/></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

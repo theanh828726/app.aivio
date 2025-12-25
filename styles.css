@@ -160,3 +160,21 @@ textarea {
   width: 50%; /* placeholder value */
   background-color: #9288f8;
 }
+
+/* Tool forms */
+.tool-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef;color:#334;font-size:12px}
+.tool-form{background:#fff;border:1px solid #ddd;border-radius:12px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+.form-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.form-group{display:flex;flex-direction:column;gap:6px}
+.form-group label{font-weight:700}
+.form-group input,.form-group select,.form-group textarea{padding:10px 12px;border:1px solid #ccc;border-radius:10px;font-size:14px}
+.form-group textarea{min-height:140px;resize:vertical}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.btn{border:0;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer}
+.btn-primary{background:#5b5ff0;color:#fff}
+.btn-secondary{background:#e6e6ef;color:#333}
+.result-box{white-space:pre-wrap;background:#fff;border:1px solid #ddd;border-radius:12px;padding:14px;margin-top:14px}
+.small{font-size:12px;color:#666}
+
+.card-link{color:inherit;text-decoration:none;display:block}

@@ -1,19 +1,29 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>Resume/CV Builder AI</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>Resume/CV Builder AI</h2>
-    <div class="placeholder-card">
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Resume/CV Builder AI</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
       <h2>Resume/CV Builder AI</h2>
       <p>Tạo CV chuyên nghiệp, tối ưu ATS.</p>
-      <p>Đang phát triển...</p>
-      <span class="button" style="background-color:#e0d5ff;color:#555;cursor:default;">Sắp ra mắt</span>
     </div>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="resume_builder" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="role">Vị trí</label><input id="role" name="role" type="text" placeholder="Nhập vị trí..."/></div>
+<div class="form-group"><label for="experience">Kinh nghiệm</label><textarea id="experience" name="experience" placeholder="Nhập kinh nghiệm..."></textarea></div>
+<div class="form-group"><label for="skills">Kỹ năng</label><input id="skills" name="skills" type="text" placeholder="Nhập kỹ năng..."/></div>
+<div class="form-group"><label for="achievements">Thành tựu</label><textarea id="achievements" name="achievements" placeholder="Nhập thành tựu..."></textarea></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

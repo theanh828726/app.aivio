@@ -1,20 +1,26 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>Check rủi ro hợp đồng</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>Check rủi ro hợp đồng</h2>
-    <p>Phân tích rủi ro pháp lý trong hợp đồng.</p>
-    <div class="input-group">
-      <label>Nội dung hợp đồng cần phân tích</label>
-      <textarea placeholder="Dán nội dung hợp đồng tại đây..."></textarea>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Check rủi ro hợp đồng</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
+      <h2>Check rủi ro hợp đồng</h2>
+      <p>Phân tích rủi ro pháp lý trong hợp đồng (tham khảo).</p>
     </div>
-    <button class="button">Phân tích rủi ro</button>
-    <div class="output-box" style="margin-top:15px;">Kết quả phân tích sẽ hiển thị ở đây.</div>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="contract_risk" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="text">Nội dung hợp đồng</label><textarea id="text" name="text" placeholder="Nhập nội dung hợp đồng..."></textarea></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

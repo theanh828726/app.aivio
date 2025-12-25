@@ -1,28 +1,26 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>Tạo biểu đồ nhanh</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>Tạo biểu đồ nhanh</h2>
-    <p>Dán CSV để tạo biểu đồ đơn giản.</p>
-    <div class="input-group">
-      <label>Dữ liệu CSV</label>
-      <textarea>label,value\nA,12\nB,18\nC,9</textarea>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tạo biểu đồ nhanh</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
+      <h2>Tạo biểu đồ nhanh</h2>
+      <p>Dán CSV để tạo biểu đồ đơn giản (gợi ý + insight).</p>
     </div>
-    <div class="input-group">
-      <label>Dữ liệu mẫu</label>
-      <select>
-        <option>Cơ bản</option>
-        <option>Mở rộng</option>
-      </select>
-    </div>
-    <div class="output-box" style="height:200px; margin-top:15px; display:flex; align-items:center; justify-content:center;">
-      Biểu đồ sẽ hiển thị ở đây.
-    </div>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="quick_chart" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="csv">Dữ liệu CSV</label><textarea id="csv" name="csv" placeholder="Nhập dữ liệu csv..."></textarea></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

@@ -1,28 +1,30 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>Product Description Generator</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>Product Description Generator</h2>
-    <p>Tạo mô tả sản phẩm hấp dẫn cho e‑commerce.</p>
-    <h3>Cơ bản</h3>
-    <div class="input-group"><label>Tên sản phẩm</label><input type="text"></div>
-    <div class="input-group"><label>Thương hiệu</label><input type="text"></div>
-    <div class="input-group"><label>Mô tả sản phẩm</label><textarea placeholder="Nhập mô tả sản phẩm..."></textarea></div>
-    <h3>Nâng cao</h3>
-    <div class="input-group"><label>Đối tượng khách hàng</label><select><option>Nam</option><option>Nữ</option><option>Trẻ em</option><option>Tất cả</option></select></div>
-    <div class="input-group"><label>Giọng điệu</label><select><option>Thân thiện</option><option>Chuyên nghiệp</option><option>Trung tính</option></select></div>
-    <div class="input-group"><label>Độ dài mô tả</label><select><option>Ngắn</option><option>Trung bình</option><option>Dài</option></select></div>
-    <div class="input-group"><label><input type="checkbox"> Bao gồm thông số kỹ thuật</label></div>
-    <div class="input-group"><label><input type="checkbox"> Tập trung lợi ích</label></div>
-    <h3>Keywords</h3>
-    <div class="input-group"><label>Từ khóa SEO</label><textarea placeholder="Nhập từ khóa SEO, mỗi dòng một từ..."></textarea></div>
-    <button class="button">Tạo mô tả sản phẩm</button>
-    <div class="output-box" style="margin-top:15px;">Kết quả mô tả sẽ hiển thị ở đây.</div>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product Description Generator</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
+      <h2>Product Description Generator</h2>
+      <p>Tạo mô tả sản phẩm hấp dẫn cho e‑commerce.</p>
+    </div>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="product_description" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="name">Tên sản phẩm</label><input id="name" name="name" type="text" placeholder="Nhập tên sản phẩm..."/></div>
+<div class="form-group"><label for="features">Tính năng/điểm nổi bật</label><textarea id="features" name="features" placeholder="Nhập tính năng/điểm nổi bật..."></textarea></div>
+<div class="form-group"><label for="audience">Đối tượng</label><input id="audience" name="audience" type="text" placeholder="Nhập đối tượng..."/></div>
+<div class="form-group"><label for="tone">Giọng điệu</label><select id="tone" name="tone"><option value="thuyết phục">thuyết phục</option><option value="cao cấp">cao cấp</option><option value="thân thiện">thân thiện</option><option value="kỹ thuật">kỹ thuật</option></select></div>
+<div class="form-group"><label for="keywords">Từ khóa SEO</label><input id="keywords" name="keywords" type="text" placeholder="Nhập từ khóa seo..."/></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

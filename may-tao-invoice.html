@@ -1,59 +1,29 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>Máy tạo invoice</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>Máy tạo invoice</h2>
-    <p>Tạo hóa đơn chuyên nghiệp nhanh chóng.</p>
-    <h3>Thông tin người bán</h3>
-    <div class="input-group"><label>Tên công ty</label><input type="text"></div>
-    <div class="input-group"><label>Địa chỉ</label><input type="text"></div>
-    <div class="input-group"><label>Số điện thoại</label><input type="text"></div>
-    <div class="input-group"><label>Email</label><input type="email"></div>
-    <div class="input-group"><label>Mã số thuế</label><input type="text"></div>
-
-    <h3>Thông tin người mua</h3>
-    <div class="input-group"><label>Tên công ty</label><input type="text"></div>
-    <div class="input-group"><label>Địa chỉ</label><input type="text"></div>
-    <div class="input-group"><label>Số điện thoại</label><input type="text"></div>
-    <div class="input-group"><label>Email</label><input type="email"></div>
-    <div class="input-group"><label>Mã số thuế</label><input type="text"></div>
-
-    <h3>Chi tiết hóa đơn</h3>
-    <div class="input-group"><label>Số hóa đơn</label><input type="text"></div>
-    <div class="input-group"><label>Ngày xuất</label><input type="date"></div>
-    <div class="input-group"><label>Ngày hết hạn</label><input type="date"></div>
-
-    <h3>Sản phẩm/Dịch vụ</h3>
-    <table style="width:100%;border-collapse:collapse;margin-bottom:20px;font-size:14px;">
-      <thead>
-        <tr style="background-color:#f0f0f0;">
-          <th style="border:1px solid #ddd;padding:8px;">Mô tả</th>
-          <th style="border:1px solid #ddd;padding:8px;">Số lượng</th>
-          <th style="border:1px solid #ddd;padding:8px;">Đơn giá</th>
-          <th style="border:1px solid #ddd;padding:8px;">Thành tiền</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="border:1px solid #ddd;padding:8px;"><input type="text" style="width:100%;"></td>
-          <td style="border:1px solid #ddd;padding:8px;"><input type="number" style="width:100%;"></td>
-          <td style="border:1px solid #ddd;padding:8px;"><input type="number" style="width:100%;"></td>
-          <td style="border:1px solid #ddd;padding:8px;"><input type="number" style="width:100%;" readonly></td>
-        </tr>
-      </tbody>
-    </table>
-    <div class="input-group"><label>VAT (%)</label><input type="number"></div>
-    <div class="input-group"><label>Giảm giá (%)</label><input type="number"></div>
-
-    <h3>Tổng kết</h3>
-    <div class="output-box">Tổng tiền sẽ được tính ở đây.</div>
-    <button class="button">Xem trước</button>
-    <button class="button" style="background-color:#ccc;color:#333;">Tải về HTML</button>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Máy tạo invoice</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
+      <h2>Máy tạo invoice</h2>
+      <p>Tạo hóa đơn dạng text/bảng.</p>
+    </div>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="invoice" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="seller">Người bán (tên/địa chỉ)</label><textarea id="seller" name="seller" placeholder="Nhập người bán (tên/địa chỉ)..."></textarea></div>
+<div class="form-group"><label for="buyer">Người mua (tên/địa chỉ)</label><textarea id="buyer" name="buyer" placeholder="Nhập người mua (tên/địa chỉ)..."></textarea></div>
+<div class="form-group"><label for="items">Danh sách hàng hóa (mỗi dòng: tên | SL | đơn giá)</label><textarea id="items" name="items" placeholder="Nhập danh sách hàng hóa (mỗi dòng: tên | sl | đơn giá)..."></textarea></div>
+<div class="form-group"><label for="note">Ghi chú thanh toán</label><textarea id="note" name="note" placeholder="Nhập ghi chú thanh toán..."></textarea></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

@@ -1,19 +1,29 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>YouTube Script Generator</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>YouTube Script Generator</h2>
-    <div class="placeholder-card">
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YouTube Script Generator</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
       <h2>YouTube Script Generator</h2>
       <p>Tạo kịch bản video YouTube hấp dẫn.</p>
-      <p>Đang phát triển...</p>
-      <span class="button" style="background-color:#e0d5ff;color:#555;cursor:default;">Sắp ra mắt</span>
     </div>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="youtube_script" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="topic">Chủ đề</label><input id="topic" name="topic" type="text" placeholder="Nhập chủ đề..."/></div>
+<div class="form-group"><label for="length">Độ dài</label><input id="length" name="length" type="text" placeholder="Nhập độ dài..."/></div>
+<div class="form-group"><label for="style">Phong cách</label><input id="style" name="style" type="text" placeholder="Nhập phong cách..."/></div>
+<div class="form-group"><label for="points">Ý chính</label><textarea id="points" name="points" placeholder="Nhập ý chính..."></textarea></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

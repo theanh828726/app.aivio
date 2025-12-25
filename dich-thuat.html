@@ -1,46 +1,29 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>Dịch thuật</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>Dịch thuật</h2>
-    <p>Dịch nhanh văn bản giữa nhiều ngôn ngữ.</p>
-    <div class="input-group">
-      <label>Ngôn ngữ nguồn</label>
-      <select>
-        <option>Tự động phát hiện</option>
-        <option>Tiếng Việt</option>
-        <option>English</option>
-        <option>中文</option>
-      </select>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dịch thuật</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
+      <h2>Dịch thuật</h2>
+      <p>Dịch nhanh văn bản giữa nhiều ngôn ngữ.</p>
     </div>
-    <div class="input-group">
-      <label>Ngôn ngữ đích</label>
-      <select>
-        <option>Tiếng Việt</option>
-        <option>English</option>
-        <option>中文</option>
-      </select>
-    </div>
-    <div class="input-group">
-      <label>Kiểu dịch</label>
-      <select>
-        <option>Thông thường</option>
-        <option>Trang trọng</option>
-        <option>Kỹ thuật</option>
-      </select>
-    </div>
-    <div class="input-group">
-      <label>Văn bản nguồn</label>
-      <textarea placeholder="Nhập văn bản cần dịch..."></textarea>
-    </div>
-    <button class="button">Dịch</button>
-    <button class="button" style="background-color:#ccc;color:#333;">Xóa tất cả</button>
-    <div class="output-box" style="margin-top:15px;">Kết quả dịch sẽ hiển thị ở đây...</div>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="translate" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="sourceLang">Ngôn ngữ nguồn</label><select id="sourceLang" name="sourceLang"><option value="auto">auto</option><option value="en">en</option><option value="vi">vi</option><option value="ja">ja</option><option value="ko">ko</option><option value="fr">fr</option><option value="de">de</option><option value="zh">zh</option></select></div>
+<div class="form-group"><label for="targetLang">Ngôn ngữ đích</label><select id="targetLang" name="targetLang"><option value="vi">vi</option><option value="en">en</option><option value="ja">ja</option><option value="ko">ko</option><option value="fr">fr</option><option value="de">de</option><option value="zh">zh</option></select></div>
+<div class="form-group"><label for="mode">Kiểu dịch</label><select id="mode" name="mode"><option value="standard">standard</option><option value="formal">formal</option><option value="casual">casual</option></select></div>
+<div class="form-group"><label for="text">Văn bản nguồn</label><textarea id="text" name="text" placeholder="Nhập văn bản nguồn..."></textarea></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>

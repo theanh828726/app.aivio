@@ -1,35 +1,28 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <title>Persona Builder</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="container">
-    <h2>Persona Builder</h2>
-    <p>Xây dựng chân dung khách hàng mục tiêu.</p>
-    <div class="input-group">
-      <label>Nguồn dữ liệu</label>
-      <select>
-        <option>Văn bản</option>
-        <option>Website</option>
-        <option>Tải file</option>
-      </select>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Persona Builder</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="container">
+  <div class="tool-header">
+    <div>
+      <h2>Persona Builder</h2>
+      <p>Xây dựng chân dung khách hàng mục tiêu.</p>
     </div>
-    <div class="input-group">
-      <label>Mô tả sản phẩm/dịch vụ</label>
-      <textarea placeholder="Mô tả chi tiết về sản phẩm/dịch vụ..."></textarea>
-    </div>
-    <div class="input-group">
-      <label>Loại persona</label>
-      <select>
-        <option>Khách hàng</option>
-        <option>Đối tác</option>
-        <option>Nhân viên</option>
-      </select>
-    </div>
-    <button class="button">Tạo Persona</button>
+    <a class="badge" href="index.html">← Quay lại</a>
   </div>
-</body>
-</html>
+
+  <form class="tool-form" data-task="persona_builder" data-output="resultBox">
+    <div class="form-row">
+      <div class="form-group"><label for="product">Sản phẩm/dịch vụ</label><input id="product" name="product" type="text" placeholder="Nhập sản phẩm/dịch vụ..."/></div>
+<div class="form-group"><label for="audience">Đối tượng khách hàng</label><input id="audience" name="audience" type="text" placeholder="Nhập đối tượng khách hàng..."/></div>
+<div class="form-group"><label for="context">Bối cảnh/Thị trường</label><textarea id="context" name="context" placeholder="Nhập bối cảnh/thị trường..."></textarea></div>
+    </div>
+    <div class="actions">
+      <button id="btnRun" class="btn btn-primary" type="submit">Chạy</button>
+      <button id="btnClear" class="btn btn-secondary" type="button">Xóa tất cả</button>
+    </div>
+    <p class="small">Lưu ý: Kết quả tạo bởi AI, hãy kiểm tra lại trước khi dùng thật.</p>
+  </form>
+
+  <div class="result-box" id="resultBox">Kết quả sẽ hiển thị ở đây...</div>
+
+  <script type="module" src="tool-runner.js"></script>
+</div></body></html>
